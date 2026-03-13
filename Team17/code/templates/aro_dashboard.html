@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>ARO Dashboard</h3>
+<form method="post" action="{{ url_for('aro_manage_grade') }}">
+  <input type="number" name="student_id" placeholder="Student ID" required><br>
+  <input type="number" name="course_id" placeholder="Course ID" required><br>
+  <input type="text" name="term" placeholder="Term (e.g., 202526S1)" required><br>
+  <input type="text" name="grade" placeholder="Grade (A+ to F)" required><br>
+  <textarea name="comments" placeholder="Comments" required></textarea><br>
+  <button type="submit">Add / Update Grade</button>
+</form>
+{% endblock %}

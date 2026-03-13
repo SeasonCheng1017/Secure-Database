@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>DRO Dashboard</h3>
+<form method="post" action="{{ url_for('dro_add_record') }}">
+  <input type="number" name="student_id" placeholder="Student ID" required><br>
+  <input type="date" name="date" required><br>
+  <textarea name="descriptions" placeholder="Description" required></textarea><br>
+  <button type="submit">Add Record</button>
+</form>
+{% endblock %}

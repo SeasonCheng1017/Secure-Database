@@ -1,0 +1,507 @@
+2025-11-20 20:23:55,620 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 20:23:55,620 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 20:23:55,623 - INFO -  * Restarting with stat
+2025-11-20 20:23:56,027 - WARNING -  * Debugger is active!
+2025-11-20 20:23:56,031 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 20:25:13,586 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:13] "GET / HTTP/1.1" 200 -
+2025-11-20 20:25:13,919 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:13] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-11-20 20:25:13,952 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-20 20:25:34,680 - INFO - User(alice.lee@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 20:25:34,682 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:34] "POST / HTTP/1.1" 200 -
+2025-11-20 20:25:34,808 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:25:42,233 - INFO - User(alice.lee@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 20:25:42,234 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:42] "POST / HTTP/1.1" 200 -
+2025-11-20 20:25:42,275 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:25:53,401 - INFO - User(alice.lee@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 20:25:53,403 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:53] "POST / HTTP/1.1" 200 -
+2025-11-20 20:25:53,450 - INFO - 127.0.0.1 - - [20/Nov/2025 20:25:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:26:02,318 - INFO - 127.0.0.1 - - [20/Nov/2025 20:26:02] "GET / HTTP/1.1" 200 -
+2025-11-20 20:26:02,385 - INFO - 127.0.0.1 - - [20/Nov/2025 20:26:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:26:18,444 - INFO - User(alice.lee@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 20:26:18,448 - INFO - 127.0.0.1 - - [20/Nov/2025 20:26:18] "POST / HTTP/1.1" 200 -
+2025-11-20 20:26:18,501 - INFO - 127.0.0.1 - - [20/Nov/2025 20:26:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:31:18,267 - INFO - User(john.doe@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 20:31:18,268 - INFO - 127.0.0.1 - - [20/Nov/2025 20:31:18] "POST / HTTP/1.1" 200 -
+2025-11-20 20:31:18,306 - INFO - 127.0.0.1 - - [20/Nov/2025 20:31:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:31:34,884 - INFO - User(dro.admin@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 20:31:34,886 - INFO - 127.0.0.1 - - [20/Nov/2025 20:31:34] "POST / HTTP/1.1" 200 -
+2025-11-20 20:31:34,952 - INFO - 127.0.0.1 - - [20/Nov/2025 20:31:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 20:35:41,567 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 20:35:41,567 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 20:35:41,571 - INFO -  * Restarting with stat
+2025-11-20 20:35:41,970 - WARNING -  * Debugger is active!
+2025-11-20 20:35:41,973 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 21:04:26,095 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 21:04:26,095 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 21:04:26,097 - INFO -  * Restarting with stat
+2025-11-20 21:04:26,466 - WARNING -  * Debugger is active!
+2025-11-20 21:04:26,469 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 21:04:50,961 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 21:04:50,961 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 21:04:50,963 - INFO -  * Restarting with stat
+2025-11-20 21:04:51,402 - WARNING -  * Debugger is active!
+2025-11-20 21:04:51,406 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 21:06:24,417 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 21:06:24,417 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 21:06:24,419 - INFO -  * Restarting with stat
+2025-11-20 21:06:24,772 - WARNING -  * Debugger is active!
+2025-11-20 21:06:24,776 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 21:06:29,351 - INFO - 127.0.0.1 - - [20/Nov/2025 21:06:29] "GET / HTTP/1.1" 200 -
+2025-11-20 21:06:29,623 - INFO - 127.0.0.1 - - [20/Nov/2025 21:06:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:06:43,608 - INFO - User(alice.lee@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 21:06:43,610 - INFO - 127.0.0.1 - - [20/Nov/2025 21:06:43] "POST / HTTP/1.1" 200 -
+2025-11-20 21:06:43,684 - INFO - 127.0.0.1 - - [20/Nov/2025 21:06:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:07:01,089 - INFO - User(alice.lee@example.com) - Login error: 1045 (28000): Access denied for user 'webapp'@'172.17.0.1' (using password: YES)
+2025-11-20 21:07:01,092 - INFO - 127.0.0.1 - - [20/Nov/2025 21:07:01] "POST / HTTP/1.1" 200 -
+2025-11-20 21:07:01,216 - INFO - 127.0.0.1 - - [20/Nov/2025 21:07:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:10:02,687 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 21:10:02,687 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 21:10:02,689 - INFO -  * Restarting with stat
+2025-11-20 21:10:03,052 - WARNING -  * Debugger is active!
+2025-11-20 21:10:03,055 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 21:10:17,037 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:17] "GET / HTTP/1.1" 200 -
+2025-11-20 21:10:17,372 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:10:24,232 - INFO - User(3) - Login success
+2025-11-20 21:10:24,234 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:24] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:10:24,292 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:24] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:10:24,343 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:10:58,476 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:58] "[35m[1mGET /student/grades HTTP/1.1[0m" 500 -
+2025-11-20 21:10:58,584 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:58] "GET /student/grades?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-11-20 21:10:58,602 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:58] "GET /student/grades?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-11-20 21:10:58,676 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:58] "GET /student/grades?__debugger__=yes&cmd=resource&f=console.png&s=3YtWgR4I3OE6n9D2i2Wm HTTP/1.1" 200 -
+2025-11-20 21:10:58,690 - INFO - 127.0.0.1 - - [20/Nov/2025 21:10:58] "GET /student/grades?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-11-20 21:11:20,598 - INFO - User(3) - Login success
+2025-11-20 21:11:20,599 - INFO - 127.0.0.1 - - [20/Nov/2025 21:11:20] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:11:20,606 - INFO - 127.0.0.1 - - [20/Nov/2025 21:11:20] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:11:20,654 - INFO - 127.0.0.1 - - [20/Nov/2025 21:11:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:13:25,850 - INFO - User(3) - Login success
+2025-11-20 21:13:25,852 - INFO - 127.0.0.1 - - [20/Nov/2025 21:13:25] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:13:25,858 - INFO - 127.0.0.1 - - [20/Nov/2025 21:13:25] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:13:25,911 - INFO - 127.0.0.1 - - [20/Nov/2025 21:13:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:14:06,158 - INFO - User(6) - Login success
+2025-11-20 21:14:06,160 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:06] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:14:06,204 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:06] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:14:06,306 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:14:32,648 - INFO - User(1) - Login success
+2025-11-20 21:14:32,651 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:32] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:14:32,670 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:32] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:14:32,707 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:14:49,843 - INFO - User(7) - Login success
+2025-11-20 21:14:49,844 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:49] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:14:49,888 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:49] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:14:50,002 - INFO - 127.0.0.1 - - [20/Nov/2025 21:14:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:18:51,630 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-20 21:18:51,630 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-20 21:18:51,631 - INFO -  * Restarting with stat
+2025-11-20 21:18:52,008 - WARNING -  * Debugger is active!
+2025-11-20 21:18:52,011 - INFO -  * Debugger PIN: 103-129-991
+2025-11-20 21:18:55,911 - INFO - 127.0.0.1 - - [20/Nov/2025 21:18:55] "GET / HTTP/1.1" 200 -
+2025-11-20 21:18:56,312 - INFO - 127.0.0.1 - - [20/Nov/2025 21:18:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:19:01,910 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:01] "GET / HTTP/1.1" 200 -
+2025-11-20 21:19:01,974 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:19:21,629 - INFO - User(3) - Login success
+2025-11-20 21:19:21,631 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:21] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-20 21:19:21,641 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:21] "GET /dashboard HTTP/1.1" 200 -
+2025-11-20 21:19:21,700 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-20 21:19:22,900 - INFO - User(3) - Viewed own grades
+2025-11-20 21:19:22,925 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:22] "GET /student/grades HTTP/1.1" 200 -
+2025-11-20 21:19:22,991 - INFO - 127.0.0.1 - - [20/Nov/2025 21:19:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 12:59:39,166 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 12:59:39,167 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 12:59:39,168 - INFO -  * Restarting with stat
+2025-11-21 12:59:39,521 - WARNING -  * Debugger is active!
+2025-11-21 12:59:39,524 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 12:59:43,263 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:43] "GET / HTTP/1.1" 200 -
+2025-11-21 12:59:43,500 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 12:59:48,515 - INFO - User(3) - Login success
+2025-11-21 12:59:48,517 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:48] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 12:59:48,530 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:48] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 12:59:48,586 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 12:59:50,044 - INFO - User(3) - Viewed own grades
+2025-11-21 12:59:50,053 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:50] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 12:59:50,105 - INFO - 127.0.0.1 - - [21/Nov/2025 12:59:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:28:59,021 - INFO -  * Detected change in 'C:\\Users\\szh\\Downloads\\computingu_webapp\\app.py', reloading
+2025-11-21 13:28:59,160 - INFO -  * Restarting with stat
+2025-11-21 13:29:02,437 - WARNING -  * Debugger is active!
+2025-11-21 13:29:02,442 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 13:29:29,690 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 13:29:29,690 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 13:29:29,691 - INFO -  * Restarting with stat
+2025-11-21 13:29:30,073 - WARNING -  * Debugger is active!
+2025-11-21 13:29:30,075 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 13:33:49,377 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 13:33:49,378 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 13:33:49,380 - INFO -  * Restarting with stat
+2025-11-21 13:33:49,780 - WARNING -  * Debugger is active!
+2025-11-21 13:33:49,782 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 13:33:54,649 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:54] "GET / HTTP/1.1" 200 -
+2025-11-21 13:33:54,930 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:33:56,976 - INFO - User(3) - Login success
+2025-11-21 13:33:56,995 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:56] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:33:57,015 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:57] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:33:57,053 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:33:58,381 - INFO - User(3) - Viewed own grades
+2025-11-21 13:33:58,416 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:58] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 13:33:58,462 - INFO - 127.0.0.1 - - [21/Nov/2025 13:33:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:05,919 - INFO - User(3) - Logout
+2025-11-21 13:34:05,920 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:05] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:34:05,936 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:05] "GET / HTTP/1.1" 200 -
+2025-11-21 13:34:05,983 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:10,584 - INFO - User(6) - Login success
+2025-11-21 13:34:10,604 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:10] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:34:10,635 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:10] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:34:10,705 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:25,550 - INFO - User(6) - Logout
+2025-11-21 13:34:25,551 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:25] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:34:25,559 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:25] "GET / HTTP/1.1" 200 -
+2025-11-21 13:34:25,604 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:29,683 - INFO - User(3) - Login success
+2025-11-21 13:34:29,699 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:29] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:34:29,704 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:29] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:34:29,739 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:30,681 - INFO - User(3) - Viewed own grades
+2025-11-21 13:34:30,690 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:30] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 13:34:30,721 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:46,051 - INFO - User(3) - Logout
+2025-11-21 13:34:46,053 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:46] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:34:46,078 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:46] "GET / HTTP/1.1" 200 -
+2025-11-21 13:34:46,116 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:34:51,351 - INFO - User(6) - Login success
+2025-11-21 13:34:51,363 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:51] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:34:51,370 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:51] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:34:51,508 - INFO - 127.0.0.1 - - [21/Nov/2025 13:34:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:35:50,741 - INFO - 127.0.0.1 - - [21/Nov/2025 13:35:50] "POST /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 13:35:50,772 - INFO - 127.0.0.1 - - [21/Nov/2025 13:35:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:36:02,326 - INFO - User(6) - Logout
+2025-11-21 13:36:02,328 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:02] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:36:02,346 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:02] "GET / HTTP/1.1" 200 -
+2025-11-21 13:36:02,437 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:36:20,679 - INFO - User(6) - Login success
+2025-11-21 13:36:20,691 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:20] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:36:20,695 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:20] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:36:20,733 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:36:48,892 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:48] "POST /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 13:36:48,921 - INFO - 127.0.0.1 - - [21/Nov/2025 13:36:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:45:44,345 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 13:45:44,345 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 13:45:44,347 - INFO -  * Restarting with stat
+2025-11-21 13:45:44,724 - WARNING -  * Debugger is active!
+2025-11-21 13:45:44,727 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 13:45:46,977 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:46] "GET / HTTP/1.1" 200 -
+2025-11-21 13:45:47,215 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:45:53,490 - INFO - User(1) - Login success
+2025-11-21 13:45:53,504 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:53] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:45:53,524 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:53] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:45:53,565 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:45:55,412 - INFO - User(1) - Viewed child's data
+2025-11-21 13:45:55,447 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:55] "GET /guardian/child_data HTTP/1.1" 200 -
+2025-11-21 13:45:55,508 - INFO - 127.0.0.1 - - [21/Nov/2025 13:45:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:46:12,989 - INFO - User(1) - Logout
+2025-11-21 13:46:12,989 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:12] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:46:12,994 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:12] "GET / HTTP/1.1" 200 -
+2025-11-21 13:46:13,028 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:46:18,939 - INFO - User(3) - Login success
+2025-11-21 13:46:18,950 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:18] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:46:18,959 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:18] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:46:19,010 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:46:19,684 - INFO - User(3) - Viewed own grades
+2025-11-21 13:46:19,699 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:19] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 13:46:19,726 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:46:21,952 - INFO - User(3) - Logout
+2025-11-21 13:46:21,952 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:46:21,966 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:21] "GET / HTTP/1.1" 200 -
+2025-11-21 13:46:21,994 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:46:27,550 - INFO - User(6) - Login success
+2025-11-21 13:46:27,562 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:27] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 13:46:27,578 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:27] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 13:46:27,673 - INFO - 127.0.0.1 - - [21/Nov/2025 13:46:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:47:06,607 - INFO - User(6) - Logout
+2025-11-21 13:47:06,608 - INFO - 127.0.0.1 - - [21/Nov/2025 13:47:06] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 13:47:06,625 - INFO - 127.0.0.1 - - [21/Nov/2025 13:47:06] "GET / HTTP/1.1" 200 -
+2025-11-21 13:47:06,656 - INFO - 127.0.0.1 - - [21/Nov/2025 13:47:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 13:51:10,873 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 13:51:10,874 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 13:51:10,877 - INFO -  * Restarting with stat
+2025-11-21 13:51:11,229 - WARNING -  * Debugger is active!
+2025-11-21 13:51:11,232 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 13:51:11,536 - INFO - 127.0.0.1 - - [21/Nov/2025 13:51:11] "GET / HTTP/1.1" 200 -
+2025-11-21 13:51:11,634 - INFO - 127.0.0.1 - - [21/Nov/2025 13:51:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:11:57,808 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 14:11:57,808 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 14:11:57,810 - INFO -  * Restarting with stat
+2025-11-21 14:11:58,170 - WARNING -  * Debugger is active!
+2025-11-21 14:11:58,172 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 14:12:04,583 - INFO - 127.0.0.1 - - [21/Nov/2025 14:12:04] "GET / HTTP/1.1" 200 -
+2025-11-21 14:12:04,838 - INFO - 127.0.0.1 - - [21/Nov/2025 14:12:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:19:09,175 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 14:19:09,175 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 14:19:09,178 - INFO -  * Restarting with stat
+2025-11-21 14:19:09,577 - WARNING -  * Debugger is active!
+2025-11-21 14:19:09,579 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 14:19:12,456 - INFO - 127.0.0.1 - - [21/Nov/2025 14:19:12] "GET / HTTP/1.1" 200 -
+2025-11-21 14:19:12,711 - INFO - 127.0.0.1 - - [21/Nov/2025 14:19:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:19:58,842 - INFO - User(test@test.com) - Login failed attempt
+2025-11-21 14:19:58,867 - INFO - 127.0.0.1 - - [21/Nov/2025 14:19:58] "POST / HTTP/1.1" 200 -
+2025-11-21 14:19:58,929 - INFO - 127.0.0.1 - - [21/Nov/2025 14:19:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:23:45,059 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 14:23:45,059 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 14:23:45,063 - INFO -  * Restarting with stat
+2025-11-21 14:23:45,965 - WARNING -  * Debugger is active!
+2025-11-21 14:23:45,970 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 14:23:50,929 - INFO - User(3) - Login success
+2025-11-21 14:23:50,950 - INFO - 127.0.0.1 - - [21/Nov/2025 14:23:50] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:23:50,976 - INFO - 127.0.0.1 - - [21/Nov/2025 14:23:50] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:23:51,152 - INFO - 127.0.0.1 - - [21/Nov/2025 14:23:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:24:05,278 - INFO - User(3) - Unauthorized ARO access
+2025-11-21 14:24:05,320 - INFO - 127.0.0.1 - - [21/Nov/2025 14:24:05] "GET /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 14:24:05,358 - INFO - 127.0.0.1 - - [21/Nov/2025 14:24:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:27:21,526 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 14:27:21,526 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 14:27:21,527 - INFO -  * Restarting with stat
+2025-11-21 14:27:22,173 - WARNING -  * Debugger is active!
+2025-11-21 14:27:22,178 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 14:27:24,072 - INFO - User(3) - Logout
+2025-11-21 14:27:24,075 - INFO - 127.0.0.1 - - [21/Nov/2025 14:27:24] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:27:24,112 - INFO - 127.0.0.1 - - [21/Nov/2025 14:27:24] "GET / HTTP/1.1" 200 -
+2025-11-21 14:27:24,324 - INFO - 127.0.0.1 - - [21/Nov/2025 14:27:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:28:18,843 - INFO - User(6) - Login success
+2025-11-21 14:28:18,855 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:18] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:28:18,868 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:18] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:28:18,945 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:28:23,173 - INFO - User(6) - Logout
+2025-11-21 14:28:23,174 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:23] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:28:23,224 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:23] "GET / HTTP/1.1" 200 -
+2025-11-21 14:28:23,257 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:28:26,554 - INFO - User(1) - Login success
+2025-11-21 14:28:26,565 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:26] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:28:26,574 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:26] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:28:26,623 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:28:27,831 - INFO - User(1) - Viewed child's data
+2025-11-21 14:28:27,863 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:27] "GET /guardian/child_data HTTP/1.1" 200 -
+2025-11-21 14:28:27,899 - INFO - 127.0.0.1 - - [21/Nov/2025 14:28:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:41:06,821 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 14:41:06,822 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 14:41:06,823 - INFO -  * Restarting with stat
+2025-11-21 14:41:07,222 - WARNING -  * Debugger is active!
+2025-11-21 14:41:07,229 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 14:41:09,574 - INFO - User(1) - Logout
+2025-11-21 14:41:09,575 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:09] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:41:09,605 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:09] "GET / HTTP/1.1" 200 -
+2025-11-21 14:41:09,877 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:41:13,746 - INFO - User(3) - Login success
+2025-11-21 14:41:13,763 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:13] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:41:13,770 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:13] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:41:13,809 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:41:34,279 - INFO - User(3) - Unauthorized ARO access
+2025-11-21 14:41:34,325 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:34] "GET /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 14:41:34,370 - INFO - 127.0.0.1 - - [21/Nov/2025 14:41:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:19,268 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 14:54:19,269 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 14:54:19,271 - INFO -  * Restarting with stat
+2025-11-21 14:54:20,124 - WARNING -  * Debugger is active!
+2025-11-21 14:54:20,130 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 14:54:24,071 - INFO - User(3) - Unauthorized ARO access
+2025-11-21 14:54:24,833 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:24] "GET /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 14:54:25,260 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:30,572 - INFO - User(3) - Logout
+2025-11-21 14:54:30,574 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:30] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:54:30,594 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:30] "GET / HTTP/1.1" 200 -
+2025-11-21 14:54:30,725 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:37,144 - INFO - User(3) - Login success
+2025-11-21 14:54:37,184 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:37] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:54:37,204 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:37] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:54:37,316 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:38,697 - INFO - User(3) - Viewed own grades
+2025-11-21 14:54:38,730 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:38] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 14:54:38,827 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:40,976 - INFO - User(3) - Logout
+2025-11-21 14:54:40,977 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:40] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:54:41,006 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:41] "GET / HTTP/1.1" 200 -
+2025-11-21 14:54:41,072 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:53,603 - INFO - User(1) - Login success
+2025-11-21 14:54:53,634 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:53] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:54:53,658 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:53] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:54:53,789 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:54,870 - INFO - User(1) - Viewed child's data
+2025-11-21 14:54:54,907 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:54] "GET /guardian/child_data HTTP/1.1" 200 -
+2025-11-21 14:54:54,997 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:54:55,984 - INFO - User(1) - Logout
+2025-11-21 14:54:55,986 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:55] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:54:56,001 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:56] "GET / HTTP/1.1" 200 -
+2025-11-21 14:54:56,090 - INFO - 127.0.0.1 - - [21/Nov/2025 14:54:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:55:02,962 - INFO - User(6) - Login success
+2025-11-21 14:55:02,982 - INFO - 127.0.0.1 - - [21/Nov/2025 14:55:02] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 14:55:03,002 - INFO - 127.0.0.1 - - [21/Nov/2025 14:55:03] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 14:55:03,099 - INFO - 127.0.0.1 - - [21/Nov/2025 14:55:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:55:39,315 - INFO - User(6) - Logout
+2025-11-21 14:55:39,316 - INFO - 127.0.0.1 - - [21/Nov/2025 14:55:39] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 14:55:39,365 - INFO - 127.0.0.1 - - [21/Nov/2025 14:55:39] "GET / HTTP/1.1" 200 -
+2025-11-21 14:55:39,455 - INFO - 127.0.0.1 - - [21/Nov/2025 14:55:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:59:04,470 - INFO - User(test@test.com) - Login failed attempt
+2025-11-21 14:59:04,502 - INFO - 127.0.0.1 - - [21/Nov/2025 14:59:04] "POST / HTTP/1.1" 200 -
+2025-11-21 14:59:04,709 - INFO - 127.0.0.1 - - [21/Nov/2025 14:59:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 14:59:06,796 - INFO - 127.0.0.1 - - [21/Nov/2025 14:59:06] "GET / HTTP/1.1" 200 -
+2025-11-21 15:06:15,698 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 15:06:15,698 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 15:06:15,699 - INFO -  * Restarting with stat
+2025-11-21 15:06:16,192 - WARNING -  * Debugger is active!
+2025-11-21 15:06:16,198 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 15:06:18,233 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:18] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2025-11-21 15:06:18,252 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:18] "GET / HTTP/1.1" 200 -
+2025-11-21 15:06:18,425 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:22,686 - INFO - User(3) - Login success
+2025-11-21 15:06:22,701 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:22] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:06:22,712 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:22] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:06:22,766 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:23,674 - INFO - User(3) - Viewed own grades
+2025-11-21 15:06:23,692 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:23] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 15:06:23,725 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:27,327 - INFO - User(3) - Logout
+2025-11-21 15:06:27,327 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:27] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:06:27,343 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:27] "GET / HTTP/1.1" 200 -
+2025-11-21 15:06:27,382 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:32,357 - INFO - User(6) - Login success
+2025-11-21 15:06:32,376 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:32] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:06:32,386 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:32] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:06:32,437 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:36,610 - INFO - User(6) - Logout
+2025-11-21 15:06:36,611 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:36] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:06:36,619 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:36] "GET / HTTP/1.1" 200 -
+2025-11-21 15:06:36,653 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:45,335 - INFO - User(1) - Login success
+2025-11-21 15:06:45,351 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:45] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:06:45,363 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:45] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:06:45,428 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:47,827 - INFO - User(1) - Viewed child's data
+2025-11-21 15:06:47,851 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:47] "GET /guardian/child_data HTTP/1.1" 200 -
+2025-11-21 15:06:47,888 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:06:50,141 - INFO - User(1) - Logout
+2025-11-21 15:06:50,141 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:50] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:06:50,153 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:50] "GET / HTTP/1.1" 200 -
+2025-11-21 15:06:50,197 - INFO - 127.0.0.1 - - [21/Nov/2025 15:06:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:07:16,851 - INFO - User(test@test.com) - Login failed attempt
+2025-11-21 15:07:16,861 - INFO - 127.0.0.1 - - [21/Nov/2025 15:07:16] "POST / HTTP/1.1" 200 -
+2025-11-21 15:07:16,896 - INFO - 127.0.0.1 - - [21/Nov/2025 15:07:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:07:59,622 - INFO - User(3) - Login success
+2025-11-21 15:07:59,638 - INFO - 127.0.0.1 - - [21/Nov/2025 15:07:59] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:07:59,645 - INFO - 127.0.0.1 - - [21/Nov/2025 15:07:59] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:07:59,715 - INFO - 127.0.0.1 - - [21/Nov/2025 15:07:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:08:10,720 - INFO - User(3) - Unauthorized ARO access
+2025-11-21 15:08:10,764 - INFO - 127.0.0.1 - - [21/Nov/2025 15:08:10] "GET /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 15:08:10,795 - INFO - 127.0.0.1 - - [21/Nov/2025 15:08:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:14:30,376 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 15:14:30,377 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 15:14:30,379 - INFO -  * Restarting with stat
+2025-11-21 15:14:30,846 - WARNING -  * Debugger is active!
+2025-11-21 15:14:30,850 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 15:14:34,234 - INFO - User(3) - Logout
+2025-11-21 15:14:34,234 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:34] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:14:34,257 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:34] "GET / HTTP/1.1" 200 -
+2025-11-21 15:14:34,465 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:14:47,274 - INFO - User(3) - Login success
+2025-11-21 15:14:47,313 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:47] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:14:47,325 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:47] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:14:47,373 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:14:48,901 - INFO - User(3) - Viewed own grades
+2025-11-21 15:14:48,918 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:48] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 15:14:48,960 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:14:50,895 - INFO - User(3) - Logout
+2025-11-21 15:14:50,895 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:50] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:14:50,901 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:50] "GET / HTTP/1.1" 200 -
+2025-11-21 15:14:50,946 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:14:56,511 - INFO - User(6) - Login success
+2025-11-21 15:14:56,538 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:56] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:14:56,553 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:56] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:14:56,616 - INFO - 127.0.0.1 - - [21/Nov/2025 15:14:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:15:00,839 - INFO - User(6) - Logout
+2025-11-21 15:15:00,839 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:00] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:15:00,845 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:00] "GET / HTTP/1.1" 200 -
+2025-11-21 15:15:00,885 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:15:07,310 - INFO - User(1) - Login success
+2025-11-21 15:15:07,326 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:07] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:15:07,342 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:07] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:15:07,391 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:15:09,065 - INFO - User(1) - Viewed child's data
+2025-11-21 15:15:09,089 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:09] "GET /guardian/child_data HTTP/1.1" 200 -
+2025-11-21 15:15:09,124 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:15:13,694 - INFO - User(1) - Logout
+2025-11-21 15:15:13,695 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:15:13,701 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:13] "GET / HTTP/1.1" 200 -
+2025-11-21 15:15:13,735 - INFO - 127.0.0.1 - - [21/Nov/2025 15:15:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:16:07,158 - INFO - User(test@test.com) - Login failed attempt
+2025-11-21 15:16:07,170 - INFO - 127.0.0.1 - - [21/Nov/2025 15:16:07] "POST / HTTP/1.1" 200 -
+2025-11-21 15:16:07,211 - INFO - 127.0.0.1 - - [21/Nov/2025 15:16:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:19:51,973 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 15:19:51,973 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 15:19:51,974 - INFO -  * Restarting with stat
+2025-11-21 15:19:52,460 - WARNING -  * Debugger is active!
+2025-11-21 15:19:52,462 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 15:19:57,642 - INFO - 127.0.0.1 - - [21/Nov/2025 15:19:57] "GET / HTTP/1.1" 200 -
+2025-11-21 15:19:57,886 - INFO - 127.0.0.1 - - [21/Nov/2025 15:19:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:06,092 - INFO - User(3) - Login success
+2025-11-21 15:20:06,108 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:06] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:20:06,125 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:06] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:20:06,179 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:08,132 - INFO - User(3) - Viewed own grades
+2025-11-21 15:20:08,146 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:08] "GET /student/grades HTTP/1.1" 200 -
+2025-11-21 15:20:08,185 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:10,234 - INFO - User(3) - Logout
+2025-11-21 15:20:10,235 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:10] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:20:10,258 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:10] "GET / HTTP/1.1" 200 -
+2025-11-21 15:20:10,294 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:15,808 - INFO - User(1) - Login success
+2025-11-21 15:20:15,826 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:15] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:20:15,840 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:15] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:20:15,902 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:16,996 - INFO - User(1) - Viewed child's data
+2025-11-21 15:20:17,025 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:17] "GET /guardian/child_data HTTP/1.1" 200 -
+2025-11-21 15:20:17,057 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:21,138 - INFO - User(1) - Logout
+2025-11-21 15:20:21,139 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:20:21,147 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:21] "GET / HTTP/1.1" 200 -
+2025-11-21 15:20:21,183 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:27,258 - INFO - User(6) - Login success
+2025-11-21 15:20:27,289 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:27] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:20:27,302 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:27] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:20:27,358 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:20:34,449 - INFO - User(6) - Logout
+2025-11-21 15:20:34,450 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:34] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-21 15:20:34,475 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:34] "GET / HTTP/1.1" 200 -
+2025-11-21 15:20:34,508 - INFO - 127.0.0.1 - - [21/Nov/2025 15:20:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:21:08,769 - INFO - User(test@test.com) - Login failed attempt
+2025-11-21 15:21:08,781 - INFO - 127.0.0.1 - - [21/Nov/2025 15:21:08] "POST / HTTP/1.1" 200 -
+2025-11-21 15:21:08,816 - INFO - 127.0.0.1 - - [21/Nov/2025 15:21:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:22:15,773 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-21 15:22:15,773 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-21 15:22:15,774 - INFO -  * Restarting with stat
+2025-11-21 15:22:16,273 - WARNING -  * Debugger is active!
+2025-11-21 15:22:16,276 - INFO -  * Debugger PIN: 103-129-991
+2025-11-21 15:22:51,123 - INFO - User(3) - Login success
+2025-11-21 15:22:51,149 - INFO - 127.0.0.1 - - [21/Nov/2025 15:22:51] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-21 15:22:51,173 - INFO - 127.0.0.1 - - [21/Nov/2025 15:22:51] "GET /dashboard HTTP/1.1" 200 -
+2025-11-21 15:22:51,421 - INFO - 127.0.0.1 - - [21/Nov/2025 15:22:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-21 15:23:03,377 - INFO - User(3) - Unauthorized ARO access
+2025-11-21 15:23:03,428 - INFO - 127.0.0.1 - - [21/Nov/2025 15:23:03] "GET /aro/manage_grade HTTP/1.1" 200 -
+2025-11-21 15:23:03,445 - INFO - 127.0.0.1 - - [21/Nov/2025 15:23:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -

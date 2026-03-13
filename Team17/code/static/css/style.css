@@ -1,0 +1,4 @@
+body {font-family:sans-serif;margin:20px;}
+header {display:flex;justify-content:space-between;margin-bottom:20px;}
+.success {color:green;}
+.danger {color:red;}

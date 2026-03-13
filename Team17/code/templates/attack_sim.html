@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Attack Simulation</h3>
+<p><strong>Attempted malicious input:</strong> {{ input }}</p>
+{% if error %}
+  <p class="danger">Error: {{ error }}</p>
+{% else %}
+  <p><strong>Status:</strong> {{ status }}</p>
+  <p><strong>Results returned:</strong> {{ result|length }}</p>
+  {% if result and result|length > 0 %}
+    <pre>{{ result|tojson(indent=2) }}</pre>
+  {% else %}
+    <p>No data leaked — parameterized query blocked injection </p>
+  {% endif %}
+{% endif %}
+{% endblock %}
